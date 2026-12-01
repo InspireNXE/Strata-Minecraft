@@ -13,6 +13,10 @@
                 "org.inspirenxe.strata.spongevanilla.StrataSpongeVanilla"
             ],
             "description": "${description}",
+            "branding": {
+                "icon": "assets/${mod_id}/icon.png",
+                "logo": "assets/${mod_id}/icon.png"
+            },
             "contributors": [
                 {
                     "name": "${mod_author}"
